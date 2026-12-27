@@ -1,0 +1,19 @@
+AAM Switch License
+Copyright (c) 2026 All Around Music. All rights reserved.
+
+You may install and use AAM Switch for free, at home or at work, on as many
+computers as you like. A business or other organization may copy it to its own
+computers.
+
+Without written permission from All Around Music, you may not sell it, publish
+or share changed versions of it, or offer it for download somewhere else.
+You are welcome to share a link to the official download page.
+
+The All Around Music and AAM names and logos belong to All Around Music.
+The app includes the Jost font, which has its own license: see
+Jost-font-license.txt. Nothing here limits your rights under that license, or
+any rights the law gives you that can't be waived.
+
+AAM Switch is provided "as is", without warranty of any kind, express or
+implied. To the extent the law allows, All Around Music is not liable for any
+damages that come from using it or from not being able to use it.
